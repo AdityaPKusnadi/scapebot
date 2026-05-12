@@ -1,0 +1,20 @@
+# ── Web-scraper backend (dish_checker_dp.py) ─────────────────────────
+undetected-chromedriver>=3.5.5
+selenium>=4.15.0
+
+# CSV / data handling
+pandas>=2.0.0
+
+# Optional: DrissionPage as an alternative backend with lower
+# detection footprint (see README.md for details).
+# DrissionPage>=4.0.0
+
+# ── IVR/Telephony backend (dish_ivr_caller.py) ──────────────────────
+twilio>=9.0.0
+openai-whisper>=20231117
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Optional: OpenAI API for cloud-based Whisper transcription
+# (only needed with --transcriber whisper-api)
+# openai>=1.0.0

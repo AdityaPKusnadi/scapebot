@@ -1,0 +1,27 @@
+[
+    {
+        "action": "pause",
+        "value": 12,
+        "comment": "Wait for the DISH welcome greeting to finish"
+    },
+    {
+        "action": "dtmf",
+        "value": "ww1",
+        "comment": "Press 1 for English (language selection menu)"
+    },
+    {
+        "action": "pause",
+        "value": 10,
+        "comment": "Wait for the main menu or account-lookup prompt"
+    },
+    {
+        "action": "dtmf",
+        "value": "ww{phone}ww#",
+        "comment": "Enter the phone number followed by # to confirm"
+    },
+    {
+        "action": "pause",
+        "value": 20,
+        "comment": "Wait for the IVR to look up the number and speak the result"
+    }
+]
